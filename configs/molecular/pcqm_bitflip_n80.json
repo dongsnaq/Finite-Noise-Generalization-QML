@@ -1,0 +1,71 @@
+{
+  "experiment_name": "pcqm_bitflip_n80",
+  "split_seed": 52,
+  "pool_size": 2000,
+  "train_pool_size": 320,
+  "development_size": 80,
+  "internal_holdout_size": 100,
+  "test_size": 1500,
+  "train_size": 80,
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "betas": [
+    0.0,
+    0.0001,
+    0.0003,
+    0.001,
+    0.003,
+    0.005,
+    0.01,
+    0.015,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.125,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "model": {
+    "n_layers": 1,
+    "use_master": false,
+    "n_hidden_layers": 0,
+    "noise_mode": "pennylane_gate",
+    "noise_type": "bit_flip",
+    "backend_name": "default.mixed",
+    "noiseless_backend_name": "default.qubit",
+    "diff_method": "backprop",
+    "true_edu": true,
+    "n_quant_bits": 16
+  },
+  "training": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.03,
+    "weight_decay": 0.0,
+    "readout_bias_initialization": "training_target_mean",
+    "gradient_clip": 1.0,
+    "checkpoint_interval": 10,
+    "diagnostic_interval": 10
+  },
+  "effective_dimension": {
+    "epsilon": 0.0001
+  },
+  "datasets": {
+    "PCQM4Mv2-HA9": {
+      "csv": "data/molecular/inputs/pcqm4mv2_ha9_2000_gap.csv",
+      "split_manifest": "data/molecular/inputs/pcqm4mv2_ha9_fixed_split.csv",
+      "target": "target_value",
+      "n_qubits": 9
+    }
+  }
+}

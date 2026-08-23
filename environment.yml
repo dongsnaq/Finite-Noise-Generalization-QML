@@ -1,0 +1,21 @@
+name: qnir
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - pytorch
+  - rdkit
+  - tqdm
+  - pytest
+  - pip
+  - pip:
+      - pennylane==0.36.0
+      - autoray==0.6.12
+      - jax==0.4.35
+      - jaxlib==0.4.35
+      - optax==0.2.3

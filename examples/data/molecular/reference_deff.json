@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "task_index": 8,
+  "dataset": "QM9-HA8",
+  "seed": 42,
+  "beta": 0.05,
+  "train_size": 160,
+  "epsilon": 0.0001,
+  "gram_normalization": "1/n_train",
+  "model_sha256": "07025edd258079f20c2c8774655241d4c75427ef24d98b8b637ac2cd859366bf",
+  "model_epochs_trained": 300,
+  "full_parameter_count": 310,
+  "quantum_parameter_count": 53,
+  "deff_full_predictor": 86.63910520930939,
+  "deff_quantum_only": 43.55443485341516,
+  "full_jacobian_rank": 160,
+  "quantum_jacobian_rank": 49,
+  "elapsed_seconds": 199.94244043598883,
+  "torch_device": "cpu",
+  "cuda_device_name": null,
+  "cache": "jacobian_train.npz"
+}
