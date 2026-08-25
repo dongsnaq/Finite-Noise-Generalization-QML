@@ -341,7 +341,7 @@ def appendix_s3(output: Path) -> None:
     colors={"Linear":"#3B5BA5","MLP-128":"#D47A2C"}; markers={"Linear":"o","MLP-128":"^"}
     fig=plt.figure(figsize=(9.4,5.95)); grid=fig.add_gridspec(2,6,hspace=.47,wspace=.78)
     axes=[fig.add_subplot(grid[0,0:2]),fig.add_subplot(grid[0,2:4]),fig.add_subplot(grid[0,4:6]),fig.add_subplot(grid[1,1:3]),fig.add_subplot(grid[1,3:5])]
-    panels=(("train_mse","(a) Training error",r"Training MSE (eV$^2$)"),("test_mse","(b) Testing error",r"Testing MSE (eV$^2$)"),("generalization_gap","(c) Generalization gap",r"$\Delta_{\rm gen}$ (eV$^2$)"),("deff_full_predictor","(d) Full-model complexity",r"$d_{\rm eff}$"),("deff_quantum_only","(e) Quantum complexity",r"$d_{\rm eff}$"))
+    panels=(("train_mse","(a) Training error",r"Training MSE (eV$^2$)"),("test_mse","(b) Testing error",r"Testing MSE (eV$^2$)"),("generalization_gap","(c) Generalization gap",r"$\Delta_{\rm gen}$ (eV$^2$)"),("deff_full_predictor","(d) Full-model effective complexity",r"$d_{\rm eff}$"),("deff_quantum_only","(e) Quantum effective complexity",r"$d_{\rm eff}$"))
     for ax,(value,title,ylabel) in zip(axes,panels):
         for readout in ("Linear","MLP-128"):
             stats=summarize(data.loc[data.readout.eq(readout)],value); x=beta_x(stats.beta); mean=stats["mean"].to_numpy(); std=stats["std"].fillna(0).to_numpy()

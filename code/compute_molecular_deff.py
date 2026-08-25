@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compute full-predictor and quantum-only effective dimensions for one run."""
+"""Compute full-predictor and quantum-only effective model complexities for one run."""
 
 from __future__ import annotations
 
@@ -216,7 +216,7 @@ def main() -> None:
             print(f"Already complete: {output_path}")
             return
         print(
-            "Recomputing stale effective-dimension cache: "
+            "Recomputing stale effective-complexity cache: "
             f"{output_path}",
             flush=True,
         )
